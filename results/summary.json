@@ -1,0 +1,476 @@
+{
+  "data": {
+    "rows_after_dedup": 49874,
+    "first_week": "2019-01-08",
+    "last_week": "2026-12-15",
+    "origins": 54,
+    "lanes": 382
+  },
+  "assumptions": {
+    "mpg": 6.5,
+    "miles_per_day": 500,
+    "dwell_days": 1.0,
+    "lookback_weeks": 4,
+    "min_lanes": 3
+  },
+  "rpm_picker": {
+    "all": {
+      "n_picks": 7142,
+      "mean_premium_pct": 10.8,
+      "median_premium_pct": 7.6,
+      "hit_rate_pct": 97.3,
+      "oracle_mean_premium_pct": 11.6,
+      "share_of_oracle_pct": 93.0
+    },
+    "texas": {
+      "n_picks": 692,
+      "mean_premium_pct": 9.6,
+      "median_premium_pct": 9.4,
+      "hit_rate_pct": 98.3,
+      "oracle_mean_premium_pct": 10.7,
+      "share_of_oracle_pct": 89.8
+    },
+    "by_band": {
+      "long (1600+ mi)": {
+        "n_picks": 4310,
+        "mean_premium_pct": 6.7,
+        "median_premium_pct": 5.7,
+        "hit_rate_pct": 96.2,
+        "oracle_mean_premium_pct": 7.7,
+        "share_of_oracle_pct": 87.3
+      },
+      "mid (800-1599 mi)": {
+        "n_picks": 1695,
+        "mean_premium_pct": 10.7,
+        "median_premium_pct": 10.3,
+        "hit_rate_pct": 98.1,
+        "oracle_mean_premium_pct": 11.4,
+        "share_of_oracle_pct": 93.6
+      },
+      "short (<800 mi)": {
+        "n_picks": 1137,
+        "mean_premium_pct": 26.7,
+        "median_premium_pct": 27.3,
+        "hit_rate_pct": 99.8,
+        "oracle_mean_premium_pct": 27.0,
+        "share_of_oracle_pct": 98.7
+      }
+    },
+    "by_year": {
+      "2019": {
+        "n_picks": 1247,
+        "mean_premium_pct": 11.7,
+        "median_premium_pct": 8.3,
+        "hit_rate_pct": 98.2,
+        "oracle_mean_premium_pct": 12.0,
+        "share_of_oracle_pct": 97.0
+      },
+      "2020": {
+        "n_picks": 1216,
+        "mean_premium_pct": 10.8,
+        "median_premium_pct": 7.5,
+        "hit_rate_pct": 97.8,
+        "oracle_mean_premium_pct": 11.6,
+        "share_of_oracle_pct": 92.7
+      },
+      "2021": {
+        "n_picks": 1050,
+        "mean_premium_pct": 12.8,
+        "median_premium_pct": 8.9,
+        "hit_rate_pct": 99.2,
+        "oracle_mean_premium_pct": 13.3,
+        "share_of_oracle_pct": 96.9
+      },
+      "2022": {
+        "n_picks": 905,
+        "mean_premium_pct": 11.0,
+        "median_premium_pct": 8.2,
+        "hit_rate_pct": 96.9,
+        "oracle_mean_premium_pct": 11.8,
+        "share_of_oracle_pct": 93.8
+      },
+      "2023": {
+        "n_picks": 910,
+        "mean_premium_pct": 10.9,
+        "median_premium_pct": 7.9,
+        "hit_rate_pct": 98.0,
+        "oracle_mean_premium_pct": 11.9,
+        "share_of_oracle_pct": 91.6
+      },
+      "2024": {
+        "n_picks": 820,
+        "mean_premium_pct": 8.3,
+        "median_premium_pct": 6.3,
+        "hit_rate_pct": 96.3,
+        "oracle_mean_premium_pct": 9.1,
+        "share_of_oracle_pct": 91.1
+      },
+      "2025": {
+        "n_picks": 509,
+        "mean_premium_pct": 9.7,
+        "median_premium_pct": 6.3,
+        "hit_rate_pct": 95.3,
+        "oracle_mean_premium_pct": 10.8,
+        "share_of_oracle_pct": 89.6
+      },
+      "2026": {
+        "n_picks": 485,
+        "mean_premium_pct": 9.3,
+        "median_premium_pct": 7.3,
+        "hit_rate_pct": 92.0,
+        "oracle_mean_premium_pct": 11.6,
+        "share_of_oracle_pct": 80.4
+      }
+    }
+  },
+  "shortest_lane_baseline": {
+    "all": {
+      "n_picks": 7318,
+      "mean_premium_pct": 3.1,
+      "median_premium_pct": 1.7,
+      "hit_rate_pct": 57.1,
+      "oracle_mean_premium_pct": 11.7,
+      "share_of_oracle_pct": 26.2
+    },
+    "texas": {
+      "n_picks": 703,
+      "mean_premium_pct": -4.0,
+      "median_premium_pct": 1.0,
+      "hit_rate_pct": 52.8,
+      "oracle_mean_premium_pct": 10.7,
+      "share_of_oracle_pct": -37.7
+    },
+    "by_band": {
+      "long (1600+ mi)": {
+        "n_picks": 4385,
+        "mean_premium_pct": -2.1,
+        "median_premium_pct": -1.5,
+        "hit_rate_pct": 42.3,
+        "oracle_mean_premium_pct": 7.7,
+        "share_of_oracle_pct": -27.1
+      },
+      "mid (800-1599 mi)": {
+        "n_picks": 1760,
+        "mean_premium_pct": 4.4,
+        "median_premium_pct": 4.4,
+        "hit_rate_pct": 72.7,
+        "oracle_mean_premium_pct": 11.4,
+        "share_of_oracle_pct": 38.2
+      },
+      "short (<800 mi)": {
+        "n_picks": 1173,
+        "mean_premium_pct": 20.3,
+        "median_premium_pct": 19.2,
+        "hit_rate_pct": 89.5,
+        "oracle_mean_premium_pct": 27.2,
+        "share_of_oracle_pct": 74.9
+      }
+    },
+    "by_year": {
+      "2019": {
+        "n_picks": 1301,
+        "mean_premium_pct": 3.8,
+        "median_premium_pct": 2.3,
+        "hit_rate_pct": 60.0,
+        "oracle_mean_premium_pct": 12.0,
+        "share_of_oracle_pct": 31.8
+      },
+      "2020": {
+        "n_picks": 1245,
+        "mean_premium_pct": 4.4,
+        "median_premium_pct": 2.3,
+        "hit_rate_pct": 65.3,
+        "oracle_mean_premium_pct": 11.6,
+        "share_of_oracle_pct": 38.3
+      },
+      "2021": {
+        "n_picks": 1074,
+        "mean_premium_pct": 3.6,
+        "median_premium_pct": 1.8,
+        "hit_rate_pct": 60.1,
+        "oracle_mean_premium_pct": 13.3,
+        "share_of_oracle_pct": 27.3
+      },
+      "2022": {
+        "n_picks": 925,
+        "mean_premium_pct": 5.0,
+        "median_premium_pct": 3.1,
+        "hit_rate_pct": 65.4,
+        "oracle_mean_premium_pct": 11.8,
+        "share_of_oracle_pct": 42.5
+      },
+      "2023": {
+        "n_picks": 925,
+        "mean_premium_pct": 3.2,
+        "median_premium_pct": 1.4,
+        "hit_rate_pct": 57.1,
+        "oracle_mean_premium_pct": 11.9,
+        "share_of_oracle_pct": 27.1
+      },
+      "2024": {
+        "n_picks": 829,
+        "mean_premium_pct": -0.5,
+        "median_premium_pct": -2.2,
+        "hit_rate_pct": 43.5,
+        "oracle_mean_premium_pct": 9.2,
+        "share_of_oracle_pct": -5.6
+      },
+      "2025": {
+        "n_picks": 522,
+        "mean_premium_pct": 1.5,
+        "median_premium_pct": -1.0,
+        "hit_rate_pct": 42.1,
+        "oracle_mean_premium_pct": 11.0,
+        "share_of_oracle_pct": 13.7
+      },
+      "2026": {
+        "n_picks": 497,
+        "mean_premium_pct": 0.0,
+        "median_premium_pct": -1.5,
+        "hit_rate_pct": 46.1,
+        "oracle_mean_premium_pct": 11.7,
+        "share_of_oracle_pct": 0.2
+      }
+    }
+  },
+  "distance_adjusted_picker": {
+    "all": {
+      "n_picks": 7141,
+      "mean_premium_pct": 8.3,
+      "median_premium_pct": 7.1,
+      "hit_rate_pct": 97.0,
+      "oracle_mean_premium_pct": 9.2,
+      "share_of_oracle_pct": 91.0
+    },
+    "texas": {
+      "n_picks": 692,
+      "mean_premium_pct": 8.9,
+      "median_premium_pct": 8.4,
+      "hit_rate_pct": 97.5,
+      "oracle_mean_premium_pct": 10.1,
+      "share_of_oracle_pct": 87.9
+    },
+    "by_band": {
+      "long (1600+ mi)": {
+        "n_picks": 4309,
+        "mean_premium_pct": 6.4,
+        "median_premium_pct": 5.5,
+        "hit_rate_pct": 96.4,
+        "oracle_mean_premium_pct": 7.3,
+        "share_of_oracle_pct": 87.6
+      },
+      "mid (800-1599 mi)": {
+        "n_picks": 1695,
+        "mean_premium_pct": 10.0,
+        "median_premium_pct": 9.6,
+        "hit_rate_pct": 97.5,
+        "oracle_mean_premium_pct": 10.9,
+        "share_of_oracle_pct": 91.9
+      },
+      "short (<800 mi)": {
+        "n_picks": 1137,
+        "mean_premium_pct": 13.3,
+        "median_premium_pct": 12.8,
+        "hit_rate_pct": 98.7,
+        "oracle_mean_premium_pct": 13.8,
+        "share_of_oracle_pct": 96.7
+      }
+    },
+    "by_year": {
+      "2019": {
+        "n_picks": 1247,
+        "mean_premium_pct": 9.2,
+        "median_premium_pct": 7.5,
+        "hit_rate_pct": 98.6,
+        "oracle_mean_premium_pct": 9.6,
+        "share_of_oracle_pct": 95.8
+      },
+      "2020": {
+        "n_picks": 1216,
+        "mean_premium_pct": 7.9,
+        "median_premium_pct": 7.0,
+        "hit_rate_pct": 97.3,
+        "oracle_mean_premium_pct": 8.8,
+        "share_of_oracle_pct": 89.6
+      },
+      "2021": {
+        "n_picks": 1050,
+        "mean_premium_pct": 8.6,
+        "median_premium_pct": 6.7,
+        "hit_rate_pct": 98.1,
+        "oracle_mean_premium_pct": 9.2,
+        "share_of_oracle_pct": 93.8
+      },
+      "2022": {
+        "n_picks": 905,
+        "mean_premium_pct": 7.8,
+        "median_premium_pct": 6.8,
+        "hit_rate_pct": 96.8,
+        "oracle_mean_premium_pct": 8.6,
+        "share_of_oracle_pct": 90.9
+      },
+      "2023": {
+        "n_picks": 910,
+        "mean_premium_pct": 9.2,
+        "median_premium_pct": 8.2,
+        "hit_rate_pct": 97.9,
+        "oracle_mean_premium_pct": 10.1,
+        "share_of_oracle_pct": 91.1
+      },
+      "2024": {
+        "n_picks": 820,
+        "mean_premium_pct": 7.6,
+        "median_premium_pct": 6.8,
+        "hit_rate_pct": 96.7,
+        "oracle_mean_premium_pct": 8.4,
+        "share_of_oracle_pct": 90.9
+      },
+      "2025": {
+        "n_picks": 508,
+        "mean_premium_pct": 7.6,
+        "median_premium_pct": 6.5,
+        "hit_rate_pct": 94.7,
+        "oracle_mean_premium_pct": 8.6,
+        "share_of_oracle_pct": 88.4
+      },
+      "2026": {
+        "n_picks": 485,
+        "mean_premium_pct": 7.7,
+        "median_premium_pct": 7.2,
+        "hit_rate_pct": 92.0,
+        "oracle_mean_premium_pct": 9.7,
+        "share_of_oracle_pct": 78.9
+      }
+    }
+  },
+  "net_per_day_picker": {
+    "all": {
+      "n_picks": 7142,
+      "mean_premium_pct": 10.5,
+      "median_premium_pct": 8.7,
+      "hit_rate_pct": 97.0,
+      "oracle_mean_premium_pct": 11.6,
+      "share_of_oracle_pct": 90.8
+    },
+    "texas": {
+      "n_picks": 692,
+      "mean_premium_pct": 10.9,
+      "median_premium_pct": 10.4,
+      "hit_rate_pct": 95.5,
+      "oracle_mean_premium_pct": 12.7,
+      "share_of_oracle_pct": 85.8
+    },
+    "by_band": {
+      "long (1600+ mi)": {
+        "n_picks": 4310,
+        "mean_premium_pct": 8.0,
+        "median_premium_pct": 6.8,
+        "hit_rate_pct": 96.8,
+        "oracle_mean_premium_pct": 9.2,
+        "share_of_oracle_pct": 87.3
+      },
+      "mid (800-1599 mi)": {
+        "n_picks": 1695,
+        "mean_premium_pct": 12.2,
+        "median_premium_pct": 12.2,
+        "hit_rate_pct": 96.5,
+        "oracle_mean_premium_pct": 13.4,
+        "share_of_oracle_pct": 91.1
+      },
+      "short (<800 mi)": {
+        "n_picks": 1137,
+        "mean_premium_pct": 17.5,
+        "median_premium_pct": 15.9,
+        "hit_rate_pct": 98.6,
+        "oracle_mean_premium_pct": 17.9,
+        "share_of_oracle_pct": 97.3
+      }
+    },
+    "by_year": {
+      "2019": {
+        "n_picks": 1247,
+        "mean_premium_pct": 11.3,
+        "median_premium_pct": 8.4,
+        "hit_rate_pct": 98.5,
+        "oracle_mean_premium_pct": 11.9,
+        "share_of_oracle_pct": 95.3
+      },
+      "2020": {
+        "n_picks": 1216,
+        "mean_premium_pct": 9.8,
+        "median_premium_pct": 8.4,
+        "hit_rate_pct": 97.5,
+        "oracle_mean_premium_pct": 10.9,
+        "share_of_oracle_pct": 89.9
+      },
+      "2021": {
+        "n_picks": 1050,
+        "mean_premium_pct": 11.1,
+        "median_premium_pct": 8.7,
+        "hit_rate_pct": 98.6,
+        "oracle_mean_premium_pct": 11.7,
+        "share_of_oracle_pct": 95.1
+      },
+      "2022": {
+        "n_picks": 905,
+        "mean_premium_pct": 10.5,
+        "median_premium_pct": 9.8,
+        "hit_rate_pct": 96.4,
+        "oracle_mean_premium_pct": 11.4,
+        "share_of_oracle_pct": 92.2
+      },
+      "2023": {
+        "n_picks": 910,
+        "mean_premium_pct": 11.4,
+        "median_premium_pct": 10.1,
+        "hit_rate_pct": 95.6,
+        "oracle_mean_premium_pct": 12.8,
+        "share_of_oracle_pct": 89.2
+      },
+      "2024": {
+        "n_picks": 820,
+        "mean_premium_pct": 9.2,
+        "median_premium_pct": 8.4,
+        "hit_rate_pct": 97.0,
+        "oracle_mean_premium_pct": 10.3,
+        "share_of_oracle_pct": 89.7
+      },
+      "2025": {
+        "n_picks": 509,
+        "mean_premium_pct": 9.2,
+        "median_premium_pct": 8.0,
+        "hit_rate_pct": 94.7,
+        "oracle_mean_premium_pct": 10.6,
+        "share_of_oracle_pct": 86.6
+      },
+      "2026": {
+        "n_picks": 485,
+        "mean_premium_pct": 10.6,
+        "median_premium_pct": 10.2,
+        "hit_rate_pct": 94.6,
+        "oracle_mean_premium_pct": 13.3,
+        "share_of_oracle_pct": 79.7
+      }
+    }
+  },
+  "distance_trap_last_52w": {
+    "short (<800 mi)": {
+      "lanes_quoted": 447,
+      "mean_rpm": 6.73,
+      "mean_net_rpm": 5.93,
+      "mean_net_per_day": 1025.0
+    },
+    "mid (800-1599 mi)": {
+      "lanes_quoted": 823,
+      "mean_rpm": 3.64,
+      "mean_net_rpm": 2.84,
+      "mean_net_per_day": 988.0
+    },
+    "long (1600+ mi)": {
+      "lanes_quoted": 2146,
+      "mean_rpm": 3.57,
+      "mean_net_rpm": 2.76,
+      "mean_net_per_day": 1145.0
+    }
+  }
+}
